@@ -1,5 +1,7 @@
 # yolov3_image_detection_practice
 
+Download the model 'yolov3-12.onnx' from https://github.com/onnx/models/tree/main/validated/vision/object_detection_segmentation/yolov3 and place it in models/ folder.
+
 How to run the script:
 
 ```
